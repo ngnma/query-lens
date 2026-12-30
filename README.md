@@ -1,12 +1,17 @@
 # 🔍 QueryLens — AI-Powered NL2SQL Agent
 
-> Turn plain English questions into validated Oracle SQL queries, execute them live, and explore results through charts, insights, and a conversational assistant.
+Turn plain English questions into validated Oracle SQL queries, execute them live, and explore results through charts, insights, and a conversational assistant.
+
+<p align="center">
+  <img width="543" alt="Query Lens screenshot" src="https://github.com/user-attachments/assets/637b35ac-f626-4b6f-ac22-2807ad853363" />
+</p>
 
 ---
 
 ## Overview
 
-**QueryLens** is an AI-powered natural language to SQL (NL2SQL) agent built for Oracle databases. It leverages OCI Generative AI to interpret user questions, generate syntactically correct Oracle SQL, validate and execute queries, and present results through an interactive Streamlit interface with charts, AI-generated insights, and a multi-turn chatbot.
+**QueryLens** is an AI-powered natural language to SQL (NL2SQL) agent built for Oracle
+ databases. It leverages OCI Generative AI to interpret user questions, generate syntactically correct Oracle SQL, validate and execute queries, and present results through an interactive Streamlit interface with charts, AI-generated insights, and a multi-turn chatbot.
 
 Originally built for the **IADS Hackathon**.
 

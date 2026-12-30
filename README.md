@@ -1,10 +1,15 @@
-# 🔍 QueryLens — AI-Powered NL2SQL Agent
+<div align="center">
+  
+# QueryLens
+AI-Powered NL2SQL Agent
 
 Turn plain English questions into validated Oracle SQL queries, execute them live, and explore results through charts, insights, and a conversational assistant.
 
 <p align="center">
   <img width="543" alt="Query Lens screenshot" src="https://github.com/user-attachments/assets/637b35ac-f626-4b6f-ac22-2807ad853363" />
 </p>
+
+</div>
 
 ---
 
